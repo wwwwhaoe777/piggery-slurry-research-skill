@@ -1,0 +1,63 @@
+id,stage,category,parameter,unit,low,high,operator,source_id,legal,note
+R01,raw,conventional,pH,pH,6.72,8.50,between,S2,false,Original pig slurry; storage and buffer conditions vary
+R02,raw,conventional,COD,g/L,26.0,46.0,between,S2,false,Small multi-study literature compilation
+R03,raw,conventional,TS,g/kg,14.9,95.8,between,S2,false,Manure collection method affects solids
+R04,raw,conventional,DM,g/L,18.4,73.0,between,S2,false,Dry matter concentration
+R05,raw,conventional,TKN,g/L,2.12,10.49,between,S2,false,TKN is not TN
+R06,raw,conventional,NH4-N,g/L,1.46,7.72,between,S2,false,TAN expressed as NH4-N
+R07,raw,conventional,TP,g/L,0.19,2.49,between,S2,false,Expressed as P
+R08,raw,conventional,TK,g/L,1.36,5.98,between,S2,false,Expressed as K
+S01,separation,conventional,pH,pH,6.76,8.40,between,S2,false,Liquid fraction of raw slurry
+S02,separation,conventional,COD,g/L,9.433,40.320,between,S2,false,Liquid fraction of raw slurry
+S03,separation,conventional,TKN,g/L,1.71,4.70,between,S2,false,Liquid fraction of raw slurry
+S04,separation,conventional,NH4-N,g/L,1.41,5.10,between,S2,false,Liquid fraction of raw slurry
+S05,separation,conventional,TP,g/L,0.06,0.40,between,S2,false,Liquid fraction of raw slurry
+S06,separation,conventional,TK,g/L,1.09,4.90,between,S2,false,Liquid fraction of raw slurry
+S07,separation_digestate,conventional,pH,pH,8.09,8.20,between,S2,false,Few literature cases
+S08,separation_digestate,conventional,DM,g/L,19.6,52.3,between,S2,false,Few cases and different separators
+S09,separation_digestate,conventional,TKN,g/L,3.10,5.20,between,S2,false,Few literature cases
+S10,separation_digestate,conventional,TP,g/L,0.21,1.17,between,S2,false,Few literature cases
+A01,anaerobic,conventional,pH,pH,7.8,8.3,between,S4,false,Trial influent after pretreatment
+A02,anaerobic,conventional,COD,mg/L,524,18479,between,S3,false,10 farms and four seasons
+A03,anaerobic,conventional,TN,mg/L,116,2288,between,S3,false,10 farms and four seasons
+A04,anaerobic,conventional,NH4-N,mg/L,22.2,1936,between,S3,false,10 farms and four seasons
+A05,anaerobic,conventional,TP,mg/L,10.7,306,between,S3,false,10 farms and four seasons
+A06,anaerobic,ratio,COD/TN,ratio,0.7,9.5,between,S3,false,Low ratio indicates limited carbon for denitrification
+T01,anaerobic,metals,Cu,mg/L,0.06,8.8,between,S3,false,Jiaxing survey
+T02,anaerobic,metals,Zn,mg/L,0.32,39.8,between,S3,false,Jiaxing survey
+T03,anaerobic,metals,Pb,mg/L,,1.40,max,S3,false,Observed ND to 1.40 mg/L
+T04,anaerobic,metals,Cd,mg/L,,0.04,max,S3,false,Observed ND to 0.04 mg/L
+T05,anaerobic,metals,Ni,mg/L,,0.39,max,S3,false,Observed ND to 0.39 mg/L
+T06,anaerobic,metals,Cr,mg/L,,0.21,max,S3,false,Observed ND to 0.21 mg/L
+X01,anaerobic,antibiotics,antibiotics_total,ug/L,10.1,1090,between,S3,false,Sum of 10 target compounds
+X02,anaerobic,antibiotics,tetracyclines,ug/L,39.8,1064,between,S3,false,TC plus OTC plus CTC
+X03,anaerobic,antibiotics,sulfonamides,ug/L,,59.7,max,S3,false,Observed ND to 59.7 ug/L
+X04,anaerobic,antibiotics,quinolones,ug/L,0.25,12.9,between,S3,false,Selected quinolones
+ST01,storage_start,storage,pH,pH,6.36,7.05,between,S5,false,Four seasons
+ST02,storage_start,storage,EC,mS/cm,2.78,7.19,between,S5,false,Four seasons
+ST03,storage_start,storage,COD,g/L,5.75,18.42,between,S5,false,Four seasons
+ST04,storage_start,storage,NH4-N,mg/L,432,801,between,S5,false,Four seasons
+ST05,storage_start,storage,TN,mg/L,1125,1888,between,S5,false,Four seasons
+ST06,storage_start,storage,NO3-N,mg/L,126,355,between,S5,false,Four seasons
+ST07,storage_start,storage,TP,mg/L,140,380,between,S5,false,Four seasons
+ST08,storage_150d,storage,pH,pH,8.07,8.98,between,S5,false,After 150 days
+ST09,storage_150d,storage,COD,g/L,0.61,12.82,between,S5,false,After 150 days
+ST10,storage_150d,storage,EC,mS/cm,1.34,6.63,between,S5,false,After 150 days
+P01,treatment,conventional,COD,mg/L,1164,3468,between,S4,false,MBR and BF-MBR influent across operating conditions
+P02,treatment,conventional,NH4-N,mg/L,406,898,between,S4,false,MBR and BF-MBR influent
+P03,treatment,conventional,TN,mg/L,1146,1516,between,S4,false,MBR and BF-MBR influent
+P04,treatment_effluent,conventional,COD,mg/L,245,339,between,S4,false,Stable MBR and BF-MBR effluent
+P05,treatment_effluent,conventional,NH4-N,mg/L,10,21,between,S4,false,Stable MBR and BF-MBR effluent
+P06,treatment_effluent,removal,TN_removal_percent,percent,13.5,40.3,between,S4,false,Operating conditions 2-3
+P07,treatment_effluent,removal,TP_removal_percent,percent,27.5,55.1,between,S4,false,Operating conditions 2-3
+L01,limit,legal,pH,pH,5.5,8.5,between,L1,true,GB/T 40750-2021 non-concentrated class I
+L02,limit,legal,water_insoluble,g/L,,50,max,L1,true,GB/T 40750-2021 class I
+L03,limit,legal,ascaris_mortality,percent,95,,min,L1,true,GB/T 40750-2021 class I
+L04,limit,legal,odor,dimensionless,,70,max,L1,true,GB/T 40750-2021 class I
+L05,limit,legal,As,mg/L,,0.30,max,L1,true,GB/T 40750-2021 class I
+L06,limit,legal,Cr6,mg/L,,1.30,max,L1,true,GB/T 40750-2021 class I
+L07,limit,legal,Cd,mg/L,,0.04,max,L1,true,GB/T 40750-2021 class I
+L08,limit,legal,Pb,mg/L,,1.20,max,L1,true,GB/T 40750-2021 class I
+L09,limit,legal,Hg,mg/L,,0.40,max,L1,true,GB/T 40750-2021 class I
+L10,limit,legal,EC_soil,mS/cm,,1.5,max,L1,true,GB/T 40750-2021 class I soil application
+L11,limit,legal,EC_foliar,mS/cm,,1.0,max,L1,true,GB/T 40750-2021 class I foliar application

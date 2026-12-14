@@ -1,0 +1,7 @@
+interface:
+  display_name: "猪场沼液研究分析"
+  short_description: "查询阶段范围与异常原因，完成清洗、EDA、统计、可视化和证据化结论"
+  default_prompt: "Use $piggery-slurry-research to preprocess this piggery slurry dataset, explore pollutant ranges and anomalies, visualize results, and derive evidence-based conclusions."
+policy:
+  allow_implicit_invocation: true
+

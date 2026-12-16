@@ -2,6 +2,10 @@
 
 面向养猪废水、厌氧沼液和还田研究的数据分析与文献查询技能。
 
+在线浏览页面：
+
+https://wwwwhaoe777.github.io/piggery-slurry-research-skill/
+
 仓库中的技能目录：
 
 ```text
